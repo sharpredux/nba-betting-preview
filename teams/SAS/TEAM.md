@@ -1,25 +1,26 @@
 ---
 team: SAS
 season: 2026-27
-last_refreshed_at: 2026-11-19T23:07:34Z
+last_refreshed_at: 2026-11-24T04:46:30Z
 ---
 # San Antonio Spurs
 
 ## Coaching and rotations
 
-Head coach: Mitch Johnson. Most frequent starters over five completed games, 2026-11-09 through 2026-11-17 ET: Dylan Harper (5/5 starts, 31.2 min/game); Stephon Castle (5/5 starts, 30.0 min/game); Victor Wembanyama (5/5 starts, 29.4 min/game). Keldon Johnson appeared off the bench in 5 games and averaged 24.6 minutes across the five-game sample.
-
-Fourth-quarter starter counts at 6:00 and 2:00 remaining, reconstructed from ESPN substitution logs with at least one usable checkpoint in 4 of five games: up 10+: 0.7 (6 checkpoints); within 5: 3.5 (2 checkpoints); down 10+: no usable checkpoints. These checkpoints can share a game. Small samples and missing or ambiguous substitutions limit confidence.
+Head coach is Mitch Johnson. Julian Champagnie, Victor Wembanyama, De’Aaron Fox, Devin Vassell and Stephon Castle started both games on Nov. 19 and 21 ET. In a 23-point win over New Orleans, Wembanyama and Castle left with 6:07 remaining and did not return. An earlier closing sample from Nov. 9–17 also showed fewer starters at late checkpoints with a double-digit lead. Rotation confidence is limited by the sample and personnel changes.
 
 ## On-court tendencies
 
-Basketball Reference 2026-27 regular season through Nov. 18 ET (15 games): 117.1 points scored and 105.9 allowed per game, 97.7 pace, 119.0 offensive rating, 107.6 defensive rating and 39.4% three-point attempt rate. Last five (3 away): 4–1, 114.4 scored and 101.4 allowed per game, 39.5% of attempts from three, 54.3% effective field goal rate and 11.0 total turnovers/game. Lineup and opponent differences limit comparisons.
+17 games, 117.3 scored and 105.4 allowed per game. From Nov. 13 to Nov. 21, San Antonio went 4–1 with 112.8 scored and 99.0 allowed. The season efficiency snapshot shows 118.1 offense and 106.0 defense per 100 possessions through Nov. 21. The short scoring sample reflects its opponents and lineups.
 
 ## Competitive posture
 
-Regular-season record through Nov. 18 ET: 12–3. The preseason objective is a return to the Finals around Victor Wembanyama. Further growth from Stephon Castle and Dylan Harper supports that push. **Preseason context** from NBA.com. Current game-specific effort, deliberate losing and any special incentive remain **unknown** without newer evidence.
+14–3 through Nov. 21. The NBA preseason preview frames a return to the Finals as the objective around Wembanyama. Current game-specific rotation priorities are unknown.
 
 ## Sources
 
-- [Basketball Reference 2026-27 team stats and standings](https://www.basketball-reference.com/leagues/NBA_2027.html) · [Coach directory](https://hoopsnightly.com/coaches) · [NBA season preview](https://www.nba.com/news/2026-27-season-preview-sas)
-- ESPN box scores and play-by-play: [2026-11-09 vs PHX](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909958) · [2026-11-11 vs CHI](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909969) · [2026-11-13 vs GS](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909302) · [2026-11-15 vs UTAH](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909988) · [2026-11-17 vs DET](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910004)
+- [NBA season preview](https://www.nba.com/news/2026-27-season-preview-sas)
+- [ESPN schedule and results](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/sa/schedule?season=2027)
+- [Game-day season efficiency snapshot](https://readthegame.com/today)
+- [ESPN box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910022)
+- [ESPN box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910027)
