@@ -2,6 +2,8 @@
 
 A portable Agent Skill for sourced NBA game predictions and betting previews. It covers the full-game spread, total, and moneyline, with schedule/rest, approximate travel, injuries, scoring context, and qualitative betting edges. A named matchup is the default scope; the skill scans a full slate only when explicitly requested.
 
+Each upcoming or live matchup preview includes an outright winner pick when the evidence supports one, even when the betting call is a pass.
+
 ## Install
 
 This repository contains one skill at its root. Clone it, then place the complete `nba-betting-preview` folder in the personal skills directory documented by your coding agent:

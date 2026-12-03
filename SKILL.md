@@ -58,7 +58,10 @@ Open with the selected local date/timezone and analysis time. Present one compac
 | Injury report | Material players and reported statuses; report issue time and unresolved key news. |
 | Spread / O-U / ML | Explicit team/side, number and price; source and observation time. |
 | PPG | Both teams' current-season PPG; season/sample context. |
+| Winner pick | The team you expect to win outright and one short reason. For completed, postponed, or canceled games, show the status. |
 | Best angle | One best supported market or pass, qualitative tier, short reason, and key risk. |
+
+Include the **Winner pick** in the preview for every upcoming or live game, even when odds are unavailable or the betting angle is **Pass**. Label live predictions and use the verified score, game clock, and relevant in-game developments. Label a close or news-dependent pick as tentative and state what could flip it. If the available evidence cannot support a prediction, state what is missing. A moneyline recommendation still requires a verified current price and evidence of value.
 
 Put the six requested surface factors—B2B, miles, injuries, spread, total, and edge—where they can be scanned without reading a long breakdown. Keep shared source/timestamp legends concise, but make each fact traceable to a direct link. Never hide missing games or fields to make the board look complete.
 
@@ -73,7 +76,7 @@ When the user requests a comprehensive, full, or detailed report for a named mat
 - **Proceed now:** Current, verified availability information supports a useful comprehensive assessment, and remaining injury uncertainty is unlikely to reverse the market conclusions. Identify any minor unresolved status without automatically delaying the report. This means the report is ready; the betting conclusion can still be pass.
 - **Wait for injury clarity:** A missing, outdated, conflicting, or unresolved availability/minutes update could materially change the preferred side, total, moneyline value, or strength of the conclusion. Name the player(s), the missing fact, the affected market(s), and how the in/out or restricted/unrestricted scenarios change the analysis. Label the current report **provisional**, and hold the affected betting call. An unaffected market may still be assessed on its own evidence.
 
-Provide the available comprehensive analysis in the current response even when recommending a wait. Include the material findings from both team profiles and how they affect the market comparison. Finish with the exact update needed and the next useful recheck trigger; give an announcement time only if sourced, otherwise say the timing is unconfirmed. Do not invent a universal “final injury report” deadline, treat the latest report as a guarantee against late changes, or automatically wait/poll in the background. Once material news arrives, refresh both availability and market prices before finalizing the conclusion; an earlier quote may no longer apply.
+Provide the available comprehensive analysis in the current response even when recommending a wait. Include the **Winner pick** near the top and explain the material findings from both team profiles and how they affect the market comparison. Finish with the exact update needed and the next useful recheck trigger; give an announcement time only if sourced, otherwise say the timing is unconfirmed. Do not invent a universal “final injury report” deadline, treat the latest report as a guarantee against late changes, or automatically wait/poll in the background. Once material news arrives, refresh both availability and market prices before finalizing the conclusion; an earlier quote may no longer apply.
 
 ## Calculation helpers
 
