@@ -1,29 +1,25 @@
 ---
 team: NOP
 season: 2026-27
-last_refreshed_at: 2026-11-21T02:48:36Z
+last_refreshed_at: 2026-12-03T02:17:56Z
 ---
 # New Orleans Pelicans
 
 ## Coaching and rotations
 
-Head coach is Jamahl Mosley. Most frequent starters over five completed games (2026-11-11 through 2026-11-18 ET) included Jeremiah Fears (5/5 starts, 31.0 MPG), Zion Williamson (5/5 starts, 30.2 MPG), Herbert Jones (5/5 starts, 28.0 MPG). Jordan Poole came off the bench in 5/5 and averaged 25.4 minutes across the five games, including any starts.
-
-Lineups reconstructed from substitutions at 6:00 and 2:00 left in the fourth quarter yielded 10/10 usable checkpoints. Ahead by 10+, 0.5 starters on court (2 checkpoints). within five, no usable checkpoints. Behind by 10+, 2.5 starters on court (8 checkpoints). Individual games can contribute twice. Score, fouls and availability affect the observed groups.
+The coach directory lists Jamahl Mosley. From 2026-11-21 through 2026-11-30 ET, the most frequent starters by games started and minutes included Jeremiah Fears (5/5 starts, 35.2 minutes/game), Herbert Jones (4/5 starts, 22.4 minutes/game), Yves Missi (4/5 starts, 20.0 minutes/game). Saddiq Bey came off the bench 3 times and averaged 31.4 minutes per team game. Close-game substitutions appeared in 4/5 games. Examples include the following substitutions. On 2026-11-29 with 39.2 left and a -2 margin, Saddiq Bey enters the game for Derik Queen. On 2026-11-30 with 5:46 left and a +4 margin, Trendon Watford enters the game for Saddiq Bey. These are individual substitutions and provide limited evidence of a stable closing unit.
 
 ## On-court tendencies
 
-StatsNext through November 19 ET, 2026-27 regular season. 115.4 points scored and 122.8 allowed per game, 101.3 pace, 111.7 offensive and 118.9 defensive points per 100 possessions, -7.1 net rating, 51.8% effective field-goal rate and 33.9% three-point attempt rate. Over the latest five completed games (2026-11-11 through 2026-11-18 ET), the team went 1–4 and averaged 110.8 scored and 123.8 allowed per game. The latest game was a 109–122 home result against DET. Recent scoring is descriptive and depends on opponent, lineup and venue.
+2026–27 regular season through Dec. 1 ET (22 games): 113.8 points scored and 120.4 allowed per game. In the last five completed games (4 away), 2–3, 107.4 scored and 111.6 allowed per game, 35.8% of attempts from three, 46.7% effective field-goal percentage and 15.6 turnovers per game. Box-score possession estimates give 103.9 points scored and 108.0 allowed per 100 possessions in those five games. This sample is descriptive and sensitive to opponents and availability.
 
 ## Competitive posture
 
-The team was 5-11 in the regular season entering November 20 ET. Specific game-by-game rotation or development goals remain unconfirmed.
-
-NBA.com preseason outlook. Internal development is a season priority in the NBA preview, with Jeremiah Fears and Derik Queen expected to grow alongside Zion Williamson and Trey Murphy.
+7–15 through Dec. 1 ET.  Current game-specific incentives and rotation priorities are unknown.
 
 ## Sources
 
-- [2026-27 coaching directory](https://hoopsnightly.com/coaches)
-- [2026-27 team performance through November 19 ET](https://statsnext.com/nba/team-stats)
-- Latest five game box scores and play-by-play. [2026-11-11 vs BKN](https://www.espn.com/nba/game/_/gameId/401909972) · [2026-11-13 vs MEM](https://www.espn.com/nba/game/_/gameId/401909300) · [2026-11-14 vs DEN](https://www.espn.com/nba/game/_/gameId/401909980) · [2026-11-16 vs GSW](https://www.espn.com/nba/game/_/gameId/401910000) · [2026-11-18 vs DET](https://www.espn.com/nba/game/_/gameId/401910013)
+- [Coach directory](https://hoopsnightly.com/coaches)
+- [ESPN 2026–27 schedule and results](https://www.espn.com/nba/team/schedule/_/name/no/season/2027)
 - [NBA season preview](https://www.nba.com/news/2026-27-season-preview-nop)
+- [2026-11-21 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910027) · [2026-11-23 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910042) · [2026-11-27 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909335) · [2026-11-29 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910058) · [2026-11-30 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910067)

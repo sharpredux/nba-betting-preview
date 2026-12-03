@@ -1,25 +1,25 @@
 ---
 team: NYK
 season: 2026-27
-last_refreshed_at: 2026-11-19T23:07:34Z
+last_refreshed_at: 2026-12-03T02:17:56Z
 ---
 # New York Knicks
 
 ## Coaching and rotations
 
-Head coach: Mike Brown. Most frequent starters over five completed games, 2026-11-10 through 2026-11-17 ET: OG Anunoby (5/5 starts, 35.2 min/game); Karl-Anthony Towns (5/5 starts, 34.8 min/game); Jalen Brunson (5/5 starts, 34.8 min/game). Miles McBride appeared off the bench in 5 games and averaged 19.4 minutes across the five-game sample.
-
-Fourth-quarter starter counts at 6:00 and 2:00 remaining, reconstructed from ESPN substitution logs with at least one usable checkpoint in 5 of five games: up 10+: 0.0 (2 checkpoints); within 5: 3.8 (4 checkpoints); down 10+: 2.0 (1 checkpoint). These checkpoints can share a game. Small samples and missing or ambiguous substitutions limit confidence.
+The coach directory lists Mike Brown. From 2026-11-22 through 2026-12-01 ET, the most frequent starters by games started and minutes included Jalen Brunson (5/5 starts, 34.8 minutes/game), Mikal Bridges (5/5 starts, 33.6 minutes/game), Karl-Anthony Towns (5/5 starts, 32.2 minutes/game). Jose Alvarado came off the bench 5 times and averaged 16.6 minutes per team game. Close-game substitutions appeared in 2/5 games. Examples include the following substitutions. On 2026-11-27 with 5:43 left and a +1 margin, Josh Hart enters the game for Mikal Bridges. On 2026-12-01 with 5:29 left and a -2 margin, Jose Alvarado enters the game for Karl-Anthony Towns. These are individual substitutions and provide limited evidence of a stable closing unit.
 
 ## On-court tendencies
 
-Basketball Reference 2026-27 regular season through Nov. 18 ET (14 games): 110.0 points scored and 103.9 allowed per game, 94.4 pace, 115.7 offensive rating, 109.2 defensive rating and 45.8% three-point attempt rate. Last five (3 away): 3–2, 110.2 scored and 103.2 allowed per game, 46.7% of attempts from three, 54.9% effective field goal rate and 14.2 total turnovers/game. Lineup and opponent differences limit comparisons.
+2026–27 regular season through Dec. 1 ET (21 games): 109.7 points scored and 105.7 allowed per game. In the last five completed games (1 away), 2–3, 112.8 scored and 114.2 allowed per game, 40.6% of attempts from three, 55.3% effective field-goal percentage and 14.6 turnovers per game. Box-score possession estimates give 110.7 points scored and 112.1 allowed per 100 possessions in those five games. This sample is descriptive and sensitive to opponents and availability.
 
 ## Competitive posture
 
-Regular-season record through Nov. 18 ET: 8–6. The preseason objective is a title defense with Jalen Brunson and the returning championship core. The roster remained veteran heavy. **Preseason context** from NBA.com. Current game-specific effort, deliberate losing and any special incentive remain **unknown** without newer evidence.
+12–9 through Dec. 1 ET. The preseason objective is a title defense with Jalen Brunson and the returning championship core. Current game-specific incentives and rotation priorities are unknown.
 
 ## Sources
 
-- [Basketball Reference 2026-27 team stats and standings](https://www.basketball-reference.com/leagues/NBA_2027.html) · [Coach directory](https://hoopsnightly.com/coaches) · [NBA season preview](https://www.nba.com/news/2026-27-season-preview-nyk)
-- ESPN box scores and play-by-play: [2026-11-10 vs MIL](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909960) · [2026-11-11 vs CLE](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909967) · [2026-11-13 vs IND](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909296) · [2026-11-15 vs TOR](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909990) · [2026-11-17 vs TOR](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910002)
+- [Coach directory](https://hoopsnightly.com/coaches)
+- [ESPN 2026–27 schedule and results](https://www.espn.com/nba/team/schedule/_/name/ny/season/2027)
+- [NBA season preview](https://www.nba.com/news/2026-27-season-preview-nyk)
+- [2026-11-22 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910034) · [2026-11-25 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909319) · [2026-11-27 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909326) · [2026-11-29 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910056) · [2026-12-01 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910071)

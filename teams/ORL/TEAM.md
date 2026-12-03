@@ -1,29 +1,25 @@
 ---
 team: ORL
 season: 2026-27
-last_refreshed_at: 2026-11-21T02:48:36Z
+last_refreshed_at: 2026-12-03T02:17:56Z
 ---
 # Orlando Magic
 
 ## Coaching and rotations
 
-Head coach is Sean Sweeney. Most frequent starters over five completed games (2026-11-10 through 2026-11-18 ET) included Franz Wagner (5/5 starts, 37.4 MPG), Desmond Bane (5/5 starts, 36.4 MPG), Anthony Black (5/5 starts, 35.8 MPG). Goga Bitadze came off the bench in 5/5 and averaged 18.6 minutes across the five games, including any starts.
-
-Lineups reconstructed from substitutions at 6:00 and 2:00 left in the fourth quarter yielded 9/10 usable checkpoints. Ahead by 10+, 3.2 starters on court (4 checkpoints). within five, 3.8 starters on court (4 checkpoints). behind by 10+, no usable checkpoints. Individual games can contribute twice. Score, fouls and availability affect the observed groups.
+The coach directory lists Sean Sweeney. From 2026-11-20 through 2026-11-29 ET, the most frequent starters by games started and minutes included Franz Wagner (5/5 starts, 34.6 minutes/game), Wendell Carter Jr. (5/5 starts, 32.8 minutes/game), Desmond Bane (5/5 starts, 32.2 minutes/game). Tristan da Silva came off the bench 5 times and averaged 28.0 minutes per team game. Close-game substitutions appeared in 2/5 games. Examples include the following substitutions. On 2026-11-20 with 3:51 left and a +1 margin, Anthony Black enters the game for Wendell Carter Jr.. On 2026-11-29 with 15.7 left and a +4 margin, Goga Bitadze enters the game for Tristan da Silva. These are individual substitutions and provide limited evidence of a stable closing unit.
 
 ## On-court tendencies
 
-StatsNext through November 19 ET, 2026-27 regular season. 109.4 points scored and 112.8 allowed per game, 97.8 pace, 111.3 offensive and 114.0 defensive points per 100 possessions, -2.7 net rating, 53.9% effective field-goal rate and 47.2% three-point attempt rate. Over the latest five completed games (2026-11-10 through 2026-11-18 ET), the team went 4–1 and averaged 113.6 scored and 106.6 allowed per game. The latest game was a 116–121 home result against PHI. Recent scoring is descriptive and depends on opponent, lineup and venue.
+2026–27 regular season through Dec. 1 ET (19 games): 107.9 points scored and 110.6 allowed per game. In the last five completed games (4 away), 3–2, 103.8 scored and 104.6 allowed per game, 45.2% of attempts from three, 54.6% effective field-goal percentage and 15.8 turnovers per game. Box-score possession estimates give 109.8 points scored and 110.6 allowed per 100 possessions in those five games. This sample is descriptive and sensitive to opponents and availability.
 
 ## Competitive posture
 
-The team was 6-8 in the regular season entering November 20 ET. Specific game-by-game rotation or development goals remain unconfirmed.
-
-The NBA.com preseason preview reports management wants improved playoff results following three first-round exits. Orlando changed coaches and added frontcourt depth around its existing core.
+9–10 through Dec. 1 ET.  Current game-specific incentives and rotation priorities are unknown.
 
 ## Sources
 
-- [2026-27 coaching directory](https://hoopsnightly.com/coaches)
-- [2026-27 team performance through November 19 ET](https://statsnext.com/nba/team-stats)
-- Latest five game box scores and play-by-play. [2026-11-10 vs SAC](https://www.espn.com/nba/game/_/gameId/401909964) · [2026-11-11 vs UTA](https://www.espn.com/nba/game/_/gameId/401909973) · [2026-11-13 vs MIL](https://www.espn.com/nba/game/_/gameId/401909297) · [2026-11-16 vs BOS](https://www.espn.com/nba/game/_/gameId/401909994) · [2026-11-18 vs PHI](https://www.espn.com/nba/game/_/gameId/401910010)
+- [Coach directory](https://hoopsnightly.com/coaches)
+- [ESPN 2026–27 schedule and results](https://www.espn.com/nba/team/schedule/_/name/orl/season/2027)
 - [NBA season preview](https://www.nba.com/news/2026-27-season-preview-orl)
+- [2026-11-20 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909306) · [2026-11-22 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910031) · [2026-11-24 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909314) · [2026-11-28 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910046) · [2026-11-29 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910055)

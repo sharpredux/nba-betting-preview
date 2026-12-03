@@ -1,30 +1,25 @@
 ---
 team: BOS
 season: 2026-27
-last_refreshed_at: 2026-11-19T03:20:32Z
+last_refreshed_at: 2026-12-03T02:17:56Z
 ---
 # Boston Celtics
 
 ## Coaching and rotations
 
-Head coach: Joe Mazzulla. Over five completed games (2026-11-08 through 2026-11-16 ET), most frequent starters included Jayson Tatum (5/5 starts, 33.0 min/game); Derrick White (5/5 starts, 28.4 min/game); Paul George (4/5 starts, 23.8 min/game). Payton Pritchard averaged 28.2 min/game with 5 bench appearances. Minutes are averaged across all five games.
-
-Fourth-quarter starter counts at 6:00 and 2:00 remaining, reconstructed from substitutions in 5/5 games: ahead by 10+: 0.8 (6 observations); within 5: 3.0 (3 observations); behind by 10+: no observations. With a double-digit lead: 1.3 at 6:00 (3 observations), 0.3 at 2:00 (3 observations). On 2026-11-15 against DAL, at 2:00 left and +37, 0 starters were on court. **Low confidence** for projecting future substitutions. Checkpoints can share a game and depend on player availability, foul trouble and time remaining.
-
-On the Nov. 18 ET refresh, ESPN still listed the same five completed games and the coaches directory still listed Joe Mazzulla. In the latest completed game, Jayson Tatum led team scoring with 24 points in 36 minutes. This is one box score observation.
+The coach directory lists Joe Mazzulla. From 2026-11-22 through 2026-11-30 ET, the most frequent starters by games started and minutes included Jayson Tatum (5/5 starts, 35.4 minutes/game), Derrick White (5/5 starts, 29.6 minutes/game), Neemias Queta (5/5 starts, 26.0 minutes/game). Payton Pritchard came off the bench 5 times and averaged 29.0 minutes per team game. Close-game substitutions appeared in 2/5 games. Examples include the following substitutions. On 2026-11-22 with 5:34 left and a -2 margin, Derrick White enters the game for Hugo Gonzalez. On 2026-11-27 with 5:10 left and a +1 margin, Derrick White enters the game for Paul George. These are individual substitutions and provide limited evidence of a stable closing unit.
 
 ## On-court tendencies
 
-StatsNext season snapshot through Nov. 17 ET: 114.8 scored and 103.3 allowed per game, 96.5 pace, 118.2 offensive and 106.1 defensive points per 100 possessions, 49.9% three-point attempt rate. Last five (3 away): 4–1, 114.8 scored and 100.0 allowed per game, 55.5% of attempts from three, 57.6% effective field goal rate, 29.0% offensive rebound rate and 12.4 turnovers/game. **Descriptive sample**. Opponent quality and lineup changes can shift these rates.
-
-ESPN completed-game baseline for 14 regular-season games through the last completed game: 114.8 points scored and 103.3 allowed per game.
+2026–27 regular season through Dec. 1 ET (21 games): 111.3 points scored and 103.1 allowed per game. In the last five completed games (4 away), 2–3, 106.8 scored and 103.6 allowed per game, 49.2% of attempts from three, 53.9% effective field-goal percentage and 17.6 turnovers per game. Box-score possession estimates give 107.8 points scored and 104.5 allowed per 100 possessions in those five games. This sample is descriptive and sensitive to opponents and availability.
 
 ## Competitive posture
 
-ESPN record after the latest sampled game: 11-3 (2026-11-16 ET). The preseason outlook expects continued playoff contention around Jayson Tatum, with veteran Paul George and Mitchell Robinson added after Jaylen Brown left. **Preseason context** from NBA.com. Current game-specific effort, deliberate losing and any special incentive remain **unknown** without newer evidence.
+13–8 through Dec. 1 ET. The preseason outlook expects continued playoff contention around Jayson Tatum, with veteran Paul George and Mitchell Robinson added after Jaylen Brown left. Current game-specific incentives and rotation priorities are unknown.
 
 ## Sources
 
-- [Current coaches directory](https://hoopsnightly.com/coaches) · [NBA season preview](https://www.nba.com/news/2026-27-season-preview-bos) · [Season stats](https://statsnext.com/nba/team-stats)
-- Game box scores and play-by-play: [2026-11-08 vs MIL](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909949) · [2026-11-10 vs PHI](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909961) · [2026-11-11 vs TOR](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909968) · [2026-11-15 vs DAL](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909989) · [2026-11-16 vs ORL](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909994)
-- [ESPN season schedule and results](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/bos/schedule?season=2027)
+- [Coach directory](https://hoopsnightly.com/coaches)
+- [ESPN 2026–27 schedule and results](https://www.espn.com/nba/team/schedule/_/name/bos/season/2027)
+- [NBA season preview](https://www.nba.com/news/2026-27-season-preview-bos)
+- [2026-11-22 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910035) · [2026-11-24 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909315) · [2026-11-27 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909330) · [2026-11-29 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910052) · [2026-11-30 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910065)

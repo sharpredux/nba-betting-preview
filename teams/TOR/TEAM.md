@@ -1,29 +1,25 @@
 ---
 team: TOR
 season: 2026-27
-last_refreshed_at: 2026-11-21T02:48:36Z
+last_refreshed_at: 2026-12-03T02:17:56Z
 ---
 # Toronto Raptors
 
 ## Coaching and rotations
 
-Head coach is Darko Rajakovic. Most frequent starters over five completed games (2026-11-11 through 2026-11-18 ET) included Ja'Kobe Walter (5/5 starts, 34.8 MPG), Immanuel Quickley (5/5 starts, 32.4 MPG), Collin Murray-Boyles (5/5 starts, 26.0 MPG). Jamal Shead came off the bench in 5/5 and averaged 22.8 minutes across the five games, including any starts.
-
-Lineups reconstructed from substitutions at 6:00 and 2:00 left in the fourth quarter yielded 10/10 usable checkpoints. Ahead by 10+, no usable checkpoints. Within five, 4.2 starters on court (4 checkpoints). behind by 10+, 3.5 starters on court (2 checkpoints). Individual games can contribute twice. Score, fouls and availability affect the observed groups.
+The coach directory lists Darko Rajakovic. From 2026-11-20 through 2026-12-01 ET, the most frequent starters by games started and minutes included Scottie Barnes (5/5 starts, 37.4 minutes/game), Immanuel Quickley (5/5 starts, 33.8 minutes/game), Ja'Kobe Walter (5/5 starts, 32.6 minutes/game). Jamison Battle came off the bench 5 times and averaged 20.2 minutes per team game. Close-game substitutions appeared in 4/5 games. Examples include the following substitutions. On 2026-11-29 with 5:02 left and a +2 margin, Immanuel Quickley enters the game for Trayce Jackson-Davis. On 2026-12-01 with 4:41 left and a -4 margin, Immanuel Quickley enters the game for Jamison Battle. These are individual substitutions and provide limited evidence of a stable closing unit.
 
 ## On-court tendencies
 
-StatsNext through November 19 ET, 2026-27 regular season. 112 points scored and 112 allowed per game, 98.1 pace, 113.7 offensive and 113.1 defensive points per 100 possessions, +0.5 net rating, 52.0% effective field-goal rate and 39.5% three-point attempt rate. Over the latest five completed games (2026-11-11 through 2026-11-18 ET), the team went 0–5 and averaged 102.8 scored and 109.4 allowed per game. The latest game was a 99–103 home result against WAS. Recent scoring is descriptive and depends on opponent, lineup and venue.
+2026–27 regular season through Dec. 1 ET (20 games): 112.6 points scored and 111.1 allowed per game. In the last five completed games (2 away), 3–2, 114.4 scored and 108.4 allowed per game, 35.4% of attempts from three, 56.6% effective field-goal percentage and 14.0 turnovers per game. Box-score possession estimates give 118.7 points scored and 112.4 allowed per 100 possessions in those five games. This sample is descriptive and sensitive to opponents and availability.
 
 ## Competitive posture
 
-The team was 5-10 in the regular season entering November 20 ET. Specific game-by-game rotation or development goals remain unconfirmed.
-
-NBA.com preseason outlook. The preseason goal is to win a playoff series after a first-round exit. Reacquiring Kawhi Leonard supports that objective around the returning younger core.
+8–12 through Dec. 1 ET. The preseason goal is to win a playoff series after a first-round exit. Current game-specific incentives and rotation priorities are unknown.
 
 ## Sources
 
-- [2026-27 coaching directory](https://hoopsnightly.com/coaches)
-- [2026-27 team performance through November 19 ET](https://statsnext.com/nba/team-stats)
-- Latest five game box scores and play-by-play. [2026-11-11 vs BOS](https://www.espn.com/nba/game/_/gameId/401909968) · [2026-11-12 vs PHI](https://www.espn.com/nba/game/_/gameId/401909976) · [2026-11-15 vs NYK](https://www.espn.com/nba/game/_/gameId/401909990) · [2026-11-17 vs NYK](https://www.espn.com/nba/game/_/gameId/401910002) · [2026-11-18 vs WAS](https://www.espn.com/nba/game/_/gameId/401910012)
+- [Coach directory](https://hoopsnightly.com/coaches)
+- [ESPN 2026–27 schedule and results](https://www.espn.com/nba/team/schedule/_/name/tor/season/2027)
 - [NBA season preview](https://www.nba.com/news/2026-27-season-preview-tor)
+- [2026-11-20 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909308) · [2026-11-23 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910039) · [2026-11-27 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909329) · [2026-11-29 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910057) · [2026-12-01 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910072)

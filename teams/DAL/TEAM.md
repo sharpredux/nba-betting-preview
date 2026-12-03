@@ -1,25 +1,25 @@
 ---
 team: DAL
 season: 2026-27
-last_refreshed_at: 2026-11-19T01:35:15Z
+last_refreshed_at: 2026-12-03T02:17:56Z
 ---
 # Dallas Mavericks
 
 ## Coaching and rotations
 
-Head coach: Dusty May. Over five completed games (2026-11-08 through 2026-11-15 ET), most frequent starters included Cooper Flagg (5/5 starts, 31.8 min/game); P.J. Washington (5/5 starts, 25.4 min/game); Caleb Martin (5/5 starts, 25.2 min/game). Walter Clayton Jr. averaged 19.8 min/game with 5 bench appearances. Minutes are averaged across all five games.
-
-Fourth-quarter starter counts at 6:00 and 2:00 remaining, reconstructed from substitutions in 5/5 games: ahead by 10+: 0.0 (2 observations); within 5: 3.5 (2 observations); behind by 10+: 0.8 (5 observations). With a double-digit lead: 0.0 at 6:00 (1 observations), 0.0 at 2:00 (1 observations). On 2026-11-08 against BKN, at 2:00 left and +28, 0 starters were on court. **Low confidence** for projecting future substitutions. Checkpoints can share a game and depend on player availability, foul trouble and time remaining.
+The coach directory lists Dusty May. From 2026-11-21 through 2026-11-30 ET, the most frequent starters by games started and minutes included Cooper Flagg (5/5 starts, 34.2 minutes/game), Zaccharie Risacher (5/5 starts, 26.8 minutes/game), Daniel Gafford (5/5 starts, 25.0 minutes/game). Naji Marshall came off the bench 5 times and averaged 22.4 minutes per team game. Close-game substitutions appeared in 3/5 games. Examples include the following substitutions. On 2026-11-22 with 24.5 left and a +5 margin, Naji Marshall enters the game for Max Christie. On 2026-11-27 with 5.0 left and a +2 margin, Walter Clayton Jr. enters the game for Morez Johnson Jr.. These are individual substitutions and provide limited evidence of a stable closing unit.
 
 ## On-court tendencies
 
-StatsNext season snapshot through Nov. 17 ET: 112.1 scored and 114.6 allowed per game, 100.2 pace, 111.8 offensive and 114.5 defensive points per 100 possessions, 42.6% three-point attempt rate. Last five (3 away): 2–3, 112.0 scored and 121.2 allowed per game, 46.2% of attempts from three, 53.2% effective field goal rate, 26.9% offensive rebound rate and 16.2 turnovers/game. **Descriptive sample**. Opponent quality and lineup changes can shift these rates.
+2026–27 regular season through Dec. 1 ET (20 games): 112.2 points scored and 112.3 allowed per game. In the last five completed games (3 away), 4–1, 112.0 scored and 109.8 allowed per game, 40.3% of attempts from three, 53.2% effective field-goal percentage and 14.0 turnovers per game. Box-score possession estimates give 111.6 points scored and 109.4 allowed per 100 possessions in those five games. This sample is descriptive and sensitive to opponents and availability.
 
 ## Competitive posture
 
-ESPN record after the latest sampled game: 7-7 (2026-11-15 ET). The NBA preview identifies building a contender around Cooper Flagg as the long-term goal. A new coach and front office are evaluating the supporting core. **Preseason context** from NBA.com. Current game-specific effort, deliberate losing and any special incentive remain **unknown** without newer evidence.
+12–8 through Dec. 1 ET. A new coach and front office are evaluating the supporting core. Current game-specific incentives and rotation priorities are unknown.
 
 ## Sources
 
-- [Current coaches directory](https://hoopsnightly.com/coaches) · [NBA season preview](https://www.nba.com/news/2026-27-season-preview-dal) · [Season stats](https://statsnext.com/nba/team-stats)
-- Game box scores and play-by-play: [2026-11-08 vs BKN](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909948) · [2026-11-09 vs IND](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909956) · [2026-11-12 vs MIN](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909978) · [2026-11-14 vs CLE](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909981) · [2026-11-15 vs BOS](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909989)
+- [Coach directory](https://hoopsnightly.com/coaches)
+- [ESPN 2026–27 schedule and results](https://www.espn.com/nba/team/schedule/_/name/dal/season/2027)
+- [NBA season preview](https://www.nba.com/news/2026-27-season-preview-dal)
+- [2026-11-21 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910025) · [2026-11-22 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910033) · [2026-11-24 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909316) · [2026-11-27 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909332) · [2026-11-30 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910065)

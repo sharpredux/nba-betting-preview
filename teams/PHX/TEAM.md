@@ -1,29 +1,25 @@
 ---
 team: PHX
 season: 2026-27
-last_refreshed_at: 2026-11-21T02:48:36Z
+last_refreshed_at: 2026-12-03T02:17:56Z
 ---
 # Phoenix Suns
 
 ## Coaching and rotations
 
-Head coach is Jordan Ott. Most frequent starters over five completed games (2026-11-10 through 2026-11-18 ET) included Devin Booker (5/5 starts, 32.4 MPG), Dillon Brooks (5/5 starts, 26.4 MPG), Miles Bridges (5/5 starts, 25.0 MPG). Collin Gillespie came off the bench in 5/5 and averaged 24.0 minutes across the five games, including any starts.
-
-Lineups reconstructed from substitutions at 6:00 and 2:00 left in the fourth quarter yielded 10/10 usable checkpoints. Ahead by 10+, 2.0 starters on court (6 checkpoints). within five, 2.0 starters on court (1 checkpoint). behind by 10+, 0.0 starters on court (1 checkpoint). Individual games can contribute twice. Score, fouls and availability affect the observed groups.
+The coach directory lists Jordan Ott. From 2026-11-23 through 2026-12-01 ET, the most frequent starters by games started and minutes included Devin Booker (5/5 starts, 37.4 minutes/game), Miles Bridges (5/5 starts, 30.6 minutes/game), Dillon Brooks (5/5 starts, 30.4 minutes/game). Collin Gillespie came off the bench 5 times and averaged 25.6 minutes per team game. Close-game substitutions appeared in 3/5 games. Examples include the following substitutions. On 2026-11-27 with 2:12 left and a +3 margin, Dillon Brooks enters the game for Jordan Goodwin. On 2026-12-01 with 5:24 left and a -2 margin, Devin Booker enters the game for Ryan Dunn. These are individual substitutions and provide limited evidence of a stable closing unit.
 
 ## On-court tendencies
 
-StatsNext through November 19 ET, 2026-27 regular season. 114.1 points scored and 115.7 allowed per game, 98.9 pace, 115.6 offensive and 116.8 defensive points per 100 possessions, -1.2 net rating, 55.4% effective field-goal rate and 42.3% three-point attempt rate. Over the latest five completed games (2026-11-10 through 2026-11-18 ET), the team went 4–1 and averaged 120.4 scored and 109.8 allowed per game. The latest game was a 128–107 road result against SAC. Recent scoring is descriptive and depends on opponent, lineup and venue.
+2026–27 regular season through Dec. 1 ET (20 games): 112.2 points scored and 114.2 allowed per game. In the last five completed games (3 away), 1–4, 107.0 scored and 112.8 allowed per game, 40.1% of attempts from three, 51.9% effective field-goal percentage and 15.0 turnovers per game. Box-score possession estimates give 106.3 points scored and 112.0 allowed per 100 possessions in those five games. This sample is descriptive and sensitive to opponents and availability.
 
 ## Competitive posture
 
-The team was 7-7 in the regular season entering November 20 ET. Specific game-by-game rotation or development goals remain unconfirmed.
-
-NBA.com preseason outlook. The preseason outlook describes a push to advance beyond the first round, building on prior defensive gains and adding Miles Bridges to a Booker-led team.
+9–11 through Dec. 1 ET. The preseason outlook describes a push to advance beyond the first round, building on prior defensive gains and adding Miles Bridges to a Booker-led team. Current game-specific incentives and rotation priorities are unknown.
 
 ## Sources
 
-- [2026-27 coaching directory](https://hoopsnightly.com/coaches)
-- [2026-27 team performance through November 19 ET](https://statsnext.com/nba/team-stats)
-- Latest five game box scores and play-by-play. [2026-11-10 vs LAC](https://www.espn.com/nba/game/_/gameId/401909962) · [2026-11-12 vs CHA](https://www.espn.com/nba/game/_/gameId/401909979) · [2026-11-15 vs LAL](https://www.espn.com/nba/game/_/gameId/401909986) · [2026-11-16 vs DEN](https://www.espn.com/nba/game/_/gameId/401910001) · [2026-11-18 vs SAC](https://www.espn.com/nba/game/_/gameId/401910018)
+- [Coach directory](https://hoopsnightly.com/coaches)
+- [ESPN 2026–27 schedule and results](https://www.espn.com/nba/team/schedule/_/name/phx/season/2027)
 - [NBA season preview](https://www.nba.com/news/2026-27-season-preview-phx)
+- [2026-11-23 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910042) · [2026-11-25 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909323) · [2026-11-27 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909332) · [2026-11-29 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910053) · [2026-12-01 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910073)
