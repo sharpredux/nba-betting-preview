@@ -11,7 +11,7 @@ Jamahl Mosley is the head coach. Jeremiah Fears started all five completed games
 
 ## On-court tendencies
 
-Through Dec. 2 ET, New Orleans averaged 114.2 points scored and 120.8 allowed in 23 regular-season games. The last five went 2–3, at 113.8 scored and 114.6 allowed per game. Across those games, 34.8% of field-goal attempts were threes, and New Orleans averaged 16.0 total turnovers. The recent sample depends on opponents and availability and includes one overtime game.
+Through Dec. 2 ET, New Orleans averaged 114.2 points scored and 120.8 allowed in 23 regular-season games. The last five went 2–3, at 113.8 scored and 114.6 allowed per game. Across those games, 34.2% of field-goal attempts were threes, and New Orleans averaged 16.0 total turnovers. The recent sample depends on opponents and availability and includes one overtime game.
 
 ## Competitive posture
 
