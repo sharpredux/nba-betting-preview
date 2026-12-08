@@ -59,7 +59,9 @@ Open with the selected local date/timezone and analysis time. Present one compac
 | Spread / O-U / ML | Explicit team/side, number and price; source and observation time. |
 | PPG | Both teams' current-season PPG; season/sample context. |
 | Winner pick | The team you expect to win outright and one short reason. For completed, postponed, or canceled games, show the status. |
-| Best angle | One best supported market or pass, qualitative tier, short reason, and key risk. |
+| Best angle | One best supported market or pass, with a labeled four-block confidence meter, short reason, and key risk. |
+
+Use the [preview format and team colors](references/preview-format.md) in every single-game and slate preview, including comprehensive reports. Put one confidence meter beside each game's best betting angle, with one red block for Pass, two orange for Lean, three yellow for Moderate, and four green for Strong. Color each team name in the matchup header or slate row using its team palette. Keep the meter with the quoted betting selection or reason for passing, below or separate from the outright winner pick.
 
 Include the **Winner pick** in the preview for every upcoming or live game, even when odds are unavailable or the betting angle is **Pass**. Label live predictions and use the verified score, game clock, and relevant in-game developments. Label a close or news-dependent pick as tentative and state what could flip it. If the available evidence cannot support a prediction, state what is missing. A moneyline recommendation still requires a verified current price and evidence of value.
 

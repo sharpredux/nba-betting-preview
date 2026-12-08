@@ -4,6 +4,8 @@ A portable Agent Skill for sourced NBA game predictions and betting previews. It
 
 Each upcoming or live matchup preview includes an outright winner pick when the evidence supports one, even when the betting call is a pass.
 
+Every single-game preview and slate shows a four-block confidence meter for each game's best betting angle and uses team colors in matchup labels. [Preview format and team colors](references/preview-format.md)
+
 ## Install
 
 This repository contains one skill at its root. Clone it, then place the complete `nba-betting-preview` folder in the personal skills directory documented by your coding agent:
