@@ -1,29 +1,23 @@
 ---
 team: CHI
 season: 2026-27
-last_refreshed_at: 2026-11-21T02:48:36Z
+last_refreshed_at: 2026-12-08T00:09:20Z
 ---
 # Chicago Bulls
 
 ## Coaching and rotations
 
-Head coach is Tiago Splitter. Most frequent starters over five completed games (2026-11-11 through 2026-11-18 ET) included Isaac Okoro (5/5 starts, 30.4 MPG), Matas Buzelis (5/5 starts, 30.2 MPG), Josh Giddey (5/5 starts, 28.4 MPG). Tre Jones came off the bench in 5/5 and averaged 21.2 minutes across the five games, including any starts.
-
-Lineups reconstructed from substitutions at 6:00 and 2:00 left in the fourth quarter yielded 10/10 usable checkpoints. Ahead by 10+, 1.2 starters on court (4 checkpoints). within five, 3.0 starters on court (2 checkpoints). behind by 10+, 2.3 starters on court (3 checkpoints). Individual games can contribute twice. Score, fouls and availability affect the observed groups.
+Head coach is Tiago Splitter. Across five completed games from 2026-11-23 to 2026-12-03 ET, the most frequent starters by starts and minutes included Matas Buzelis (5/5 starts, 31.6 minutes per team game); Buddy Hield (5/5 starts, 26.6 minutes per team game); Isaac Okoro (5/5 starts, 25.4 minutes per team game). Jordan Hawkins came off the bench in 5 games and averaged 21.4 minutes per team game. A stable closing unit is unconfirmed.
 
 ## On-court tendencies
 
-StatsNext through November 19 ET, 2026-27 regular season. 116.2 points scored and 124.6 allowed per game, 103.8 pace, 111.1 offensive and 119.1 defensive points per 100 possessions, -8.0 net rating, 52.7% effective field-goal rate and 45.8% three-point attempt rate. Over the latest five completed games (2026-11-11 through 2026-11-18 ET), the team went 3–2 and averaged 122.6 scored and 116.0 allowed per game. The latest game was a 137–107 road result against BKN. Recent scoring is descriptive and depends on opponent, lineup and venue.
+Through 2026-12-03 ET, the 2026–27 regular season shows 115.7 points scored and 121.2 allowed per game (21 games). The last five went 4–1, with 112.8 scored and 110.6 allowed per game. In those five, 47.9% of shots were three-point attempts, effective field-goal percentage was 54.5%, and the team averaged 14.0 total turnovers. Estimated points per 100 possessions were 114.0 scored and 111.7 allowed, using the mean of both teams’ box-score possession estimates. The recent sample is sensitive to opponents, venue and personnel.
 
 ## Competitive posture
 
-The team was 4-10 in the regular season entering November 20 ET. Specific game-by-game rotation or development goals remain unconfirmed.
-
-NBA.com preseason outlook. Development is a clear preseason priority under a new front office and coach, with Caleb Wilson joining Matas Buzelis and Josh Giddey. Norman Powell adds veteran scoring.
+The team entered Dec. 7 ET 8–13, in conference position 10, with a -116 point differential. Current game-specific incentives beyond standings position are unconfirmed.
 
 ## Sources
 
-- [2026-27 coaching directory](https://hoopsnightly.com/coaches)
-- [2026-27 team performance through November 19 ET](https://statsnext.com/nba/team-stats)
-- Latest five game box scores and play-by-play. [2026-11-11 vs SAS](https://www.espn.com/nba/game/_/gameId/401909969) · [2026-11-13 vs ATL](https://www.espn.com/nba/game/_/gameId/401909299) · [2026-11-14 vs MIN](https://www.espn.com/nba/game/_/gameId/401909984) · [2026-11-16 vs CLE](https://www.espn.com/nba/game/_/gameId/401909995) · [2026-11-18 vs BKN](https://www.espn.com/nba/game/_/gameId/401910011)
-- [NBA season preview](https://www.nba.com/news/2026-27-season-preview-chi)
+- [Coach directory](https://hoopsnightly.com/coaches) · [2026–27 standings](https://site.api.espn.com/apis/v2/sports/basketball/nba/standings?season=2027) · [Team schedule](https://www.espn.com/nba/team/schedule/_/name/chi/season/2027)
+- Recent box scores: [2026-11-23 CLE @ CHI](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910041) · [2026-11-25 CHI @ CHA](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909318) · [2026-11-28 IND @ CHI](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910048) · [2026-12-01 NY @ CHI](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910071) · [2026-12-03 CLE @ CHI](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910087).

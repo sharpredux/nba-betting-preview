@@ -1,25 +1,23 @@
 ---
 team: MIA
 season: 2026-27
-last_refreshed_at: 2026-11-19T01:35:15Z
+last_refreshed_at: 2026-12-08T00:09:20Z
 ---
 # Miami Heat
 
 ## Coaching and rotations
 
-Head coach: Erik Spoelstra. Over five completed games (2026-11-08 through 2026-11-16 ET), most frequent starters included Davion Mitchell (5/5 starts, 36.4 min/game); Bam Adebayo (5/5 starts, 32.2 min/game); Giannis Antetokounmpo (5/5 starts, 31.2 min/game). Andrew Wiggins averaged 28.0 min/game with 5 bench appearances. Minutes are averaged across all five games.
-
-Fourth-quarter starter counts at 6:00 and 2:00 remaining, reconstructed from substitutions in 5/5 games: ahead by 10+: 2.2 (5 observations); within 5: 4.0 (1 observations); behind by 10+: no observations. With a double-digit lead: 2.3 at 6:00 (3 observations), 2.0 at 2:00 (2 observations). On 2026-11-16 against HOU, at 2:00 left and +24, 0 starters were on court. **Low confidence** for projecting future substitutions. Checkpoints can share a game and depend on player availability, foul trouble and time remaining.
+Head coach is Erik Spoelstra. Across five completed games from 2026-11-25 to 2026-12-03 ET, the most frequent starters by starts and minutes included Davion Mitchell (5/5 starts, 37.4 minutes per team game); Bam Adebayo (5/5 starts, 36.2 minutes per team game); Klay Thompson (5/5 starts, 27.8 minutes per team game). Andrew Wiggins came off the bench in 5 games and averaged 22.2 minutes per team game. A stable closing unit is unconfirmed.
 
 ## On-court tendencies
 
-StatsNext season snapshot through Nov. 17 ET: 119.4 scored and 119.1 allowed per game, 102.0 pace, 116.0 offensive and 116.2 defensive points per 100 possessions, 44.9% three-point attempt rate. Last five (2 away): 5–0, 125.4 scored and 113.0 allowed per game, 47.1% of attempts from three, 57.0% effective field goal rate, 26.1% offensive rebound rate and 10.6 turnovers/game. **Descriptive sample**. Opponent quality and lineup changes can shift these rates.
+Through 2026-12-03 ET, the 2026–27 regular season shows 118.9 points scored and 117.5 allowed per game (21 games). The last five went 4–1, with 113.2 scored and 111.2 allowed per game. In those five, 43.3% of shots were three-point attempts, effective field-goal percentage was 54.1%, and the team averaged 14.2 total turnovers. Estimated points per 100 possessions were 109.9 scored and 108.0 allowed, using the mean of both teams’ box-score possession estimates. The recent sample is sensitive to opponents, venue and personnel.
 
 ## Competitive posture
 
-ESPN record after the latest sampled game: 8-6 (2026-11-16 ET). Adding Giannis Antetokounmpo and pairing him with Bam Adebayo supports a win-now interpretation. The NBA preview describes championship aspirations. **Preseason context** from NBA.com. Current game-specific effort, deliberate losing and any special incentive remain **unknown** without newer evidence.
+The team entered Dec. 7 ET 14–7, in conference position 2, with a +30 point differential. Current game-specific incentives beyond standings position are unconfirmed.
 
 ## Sources
 
-- [Current coaches directory](https://hoopsnightly.com/coaches) · [NBA season preview](https://www.nba.com/news/2026-27-season-preview-mia) · [Season stats](https://statsnext.com/nba/team-stats)
-- Game box scores and play-by-play: [2026-11-08 vs SAC](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909951) · [2026-11-10 vs UTA](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909963) · [2026-11-13 vs CLE](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909298) · [2026-11-14 vs DET](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909982) · [2026-11-16 vs HOU](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909998)
+- [Coach directory](https://hoopsnightly.com/coaches) · [2026–27 standings](https://site.api.espn.com/apis/v2/sports/basketball/nba/standings?season=2027) · [Team schedule](https://www.espn.com/nba/team/schedule/_/name/mia/season/2027)
+- Recent box scores: [2026-11-25 MIA @ PHI](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909317) · [2026-11-27 MIA @ NY](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909326) · [2026-11-29 MIA @ CLE](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910054) · [2026-12-01 ATL @ MIA](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910070) · [2026-12-03 WSH @ MIA](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910086).

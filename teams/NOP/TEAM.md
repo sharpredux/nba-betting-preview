@@ -1,25 +1,23 @@
 ---
 team: NOP
 season: 2026-27
-last_refreshed_at: 2026-12-03T02:17:56Z
+last_refreshed_at: 2026-12-08T00:09:20Z
 ---
 # New Orleans Pelicans
 
 ## Coaching and rotations
 
-The coach directory lists Jamahl Mosley. From 2026-11-21 through 2026-11-30 ET, the most frequent starters by games started and minutes included Jeremiah Fears (5/5 starts, 35.2 minutes/game), Herbert Jones (4/5 starts, 22.4 minutes/game), Yves Missi (4/5 starts, 20.0 minutes/game). Saddiq Bey came off the bench 3 times and averaged 31.4 minutes per team game. Close-game substitutions appeared in 4/5 games. Examples include the following substitutions. On 2026-11-29 with 39.2 left and a -2 margin, Saddiq Bey enters the game for Derik Queen. On 2026-11-30 with 5:46 left and a +4 margin, Trendon Watford enters the game for Saddiq Bey. These are individual substitutions and provide limited evidence of a stable closing unit.
+Jamahl Mosley is the head coach. Jeremiah Fears started all five completed games from Nov. 23 to Dec. 2 ET and averaged 35.2 minutes. Zion Williamson and Trey Murphy III started four games each. Saddiq Bey played in all five, both as a starter and off the bench. A stable closing group is unconfirmed.
 
 ## On-court tendencies
 
-2026–27 regular season through Dec. 1 ET (22 games): 113.8 points scored and 120.4 allowed per game. In the last five completed games (4 away), 2–3, 107.4 scored and 111.6 allowed per game, 35.8% of attempts from three, 46.7% effective field-goal percentage and 15.6 turnovers per game. Box-score possession estimates give 103.9 points scored and 108.0 allowed per 100 possessions in those five games. This sample is descriptive and sensitive to opponents and availability.
+Through Dec. 2 ET, New Orleans averaged 114.2 points scored and 120.8 allowed in 23 regular-season games. The last five went 2–3, at 113.8 scored and 114.6 allowed per game. Across those games, 34.8% of field-goal attempts were threes, and New Orleans averaged 16.0 total turnovers. The recent sample depends on opponents and availability and includes one overtime game.
 
 ## Competitive posture
 
-7–15 through Dec. 1 ET.  Current game-specific incentives and rotation priorities are unknown.
+New Orleans entered Dec. 7 ET at 7–16, 12th in the West, with a −152 scoring differential. Current game-specific goals and incentives are unconfirmed beyond standings position.
 
 ## Sources
 
-- [Coach directory](https://hoopsnightly.com/coaches)
-- [ESPN 2026–27 schedule and results](https://www.espn.com/nba/team/schedule/_/name/no/season/2027)
-- [NBA season preview](https://www.nba.com/news/2026-27-season-preview-nop)
-- [2026-11-21 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910027) · [2026-11-23 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910042) · [2026-11-27 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909335) · [2026-11-29 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910058) · [2026-11-30 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910067)
+- [Coach directory](https://hoopsnightly.com/coaches) · [2026–27 standings](https://site.api.espn.com/apis/v2/sports/basketball/nba/standings?season=2027) · [Team schedule](https://www.espn.com/nba/team/schedule/_/name/no/season/2027)
+- Recent box scores: [Nov. 23 vs. Phoenix](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910042) · [Nov. 27 at LA Clippers](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909335) · [Nov. 29 at Portland](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910058) · [Nov. 30 at Sacramento](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910067) · [Dec. 2 vs. LA Lakers](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910081).

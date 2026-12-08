@@ -1,25 +1,23 @@
 ---
 team: CHA
 season: 2026-27
-last_refreshed_at: 2026-12-03T02:17:56Z
+last_refreshed_at: 2026-12-08T00:09:20Z
 ---
 # Charlotte Hornets
 
 ## Coaching and rotations
 
-The coach directory lists Charles Lee. From 2026-11-20 through 2026-11-30 ET, the most frequent starters by games started and minutes included Naz Reid (5/5 starts, 35.8 minutes/game), Brandon Miller (5/5 starts, 33.4 minutes/game), Coby White (5/5 starts, 28.2 minutes/game). Christian Anderson came off the bench 5 times and averaged 22.8 minutes per team game. Close-game substitutions appeared in 2/5 games. Examples include the following substitutions. On 2026-11-25 with 5:29 left and a -3 margin, Brandon Miller enters the game for Royce O'Neale. On 2026-11-28 with 3.5 left and a -2 margin, Ryan Kalkbrenner enters the game for Grant Williams. These are individual substitutions and provide limited evidence of a stable closing unit.
+Head coach is Charles Lee. Across five completed games from 2026-11-23 to 2026-12-02 ET, the most frequent starters by starts and minutes included Naz Reid (5/5 starts, 34.4 minutes per team game); Brandon Miller (5/5 starts, 33.8 minutes per team game); Coby White (5/5 starts, 29.0 minutes per team game). Christian Anderson came off the bench in 5 games and averaged 23.0 minutes per team game. A stable closing unit is unconfirmed.
 
 ## On-court tendencies
 
-2026–27 regular season through Dec. 1 ET (19 games): 102.4 points scored and 110.6 allowed per game. In the last five completed games (1 away), 1–4, 108.8 scored and 111.2 allowed per game, 45.6% of attempts from three, 51.1% effective field-goal percentage and 12.8 turnovers per game. Box-score possession estimates give 114.9 points scored and 117.4 allowed per 100 possessions in those five games. This sample is descriptive and sensitive to opponents and availability.
+Through 2026-12-02 ET, the 2026–27 regular season shows 102.2 points scored and 110.3 allowed per game (20 games). The last five went 1–4, with 109.2 scored and 110.0 allowed per game. In those five, 47.2% of shots were three-point attempts, effective field-goal percentage was 51.4%, and the team averaged 12.2 total turnovers. Estimated points per 100 possessions were 115.4 scored and 116.3 allowed, using the mean of both teams’ box-score possession estimates. The recent sample is sensitive to opponents, venue and personnel.
 
 ## Competitive posture
 
-5–14 through Dec. 1 ET. The front office shifted the core toward Brandon Miller and Kon Knueppel by trading LaMelo Ball and Miles Bridges. The preseason outlook emphasizes building on a Play-In season with those two. Current game-specific incentives and rotation priorities are unknown.
+The team entered Dec. 7 ET 5–15, in conference position 14, with a -162 point differential. Current game-specific incentives beyond standings position are unconfirmed.
 
 ## Sources
 
-- [Coach directory](https://hoopsnightly.com/coaches)
-- [ESPN 2026–27 schedule and results](https://www.espn.com/nba/team/schedule/_/name/cha/season/2027)
-- [NBA season preview](https://www.nba.com/news/2026-27-season-preview-cha)
-- [2026-11-20 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909305) · [2026-11-23 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910036) · [2026-11-25 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909318) · [2026-11-28 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910047) · [2026-11-30 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910061)
+- [Coach directory](https://hoopsnightly.com/coaches) · [2026–27 standings](https://site.api.espn.com/apis/v2/sports/basketball/nba/standings?season=2027) · [Team schedule](https://www.espn.com/nba/team/schedule/_/name/cha/season/2027)
+- Recent box scores: [2026-11-23 MEM @ CHA](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910036) · [2026-11-25 CHI @ CHA](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909318) · [2026-11-28 BKN @ CHA](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910047) · [2026-11-30 WSH @ CHA](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910061) · [2026-12-02 CHA @ BOS](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910078).

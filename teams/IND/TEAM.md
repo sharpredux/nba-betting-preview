@@ -1,25 +1,23 @@
 ---
 team: IND
 season: 2026-27
-last_refreshed_at: 2026-12-03T02:17:56Z
+last_refreshed_at: 2026-12-08T00:09:20Z
 ---
 # Indiana Pacers
 
 ## Coaching and rotations
 
-The coach directory lists Rick Carlisle. From 2026-11-22 through 2026-12-01 ET, the most frequent starters by games started and minutes included Andrew Nembhard (5/5 starts, 32.2 minutes/game), Pascal Siakam (5/5 starts, 31.2 minutes/game), Ivica Zubac (5/5 starts, 29.0 minutes/game). Obi Toppin came off the bench 5 times and averaged 20.2 minutes per team game. Close-game substitutions appeared in 2/5 games. Examples include the following substitutions. On 2026-11-23 with 4:57 left and a +4 margin, Braden Smith enters the game for Jarace Walker. On 2026-11-28 with 5:53 left and a +2 margin, Aaron Nesmith enters the game for Jalen Slawson. These are individual substitutions and provide limited evidence of a stable closing unit.
+Head coach is Rick Carlisle. Across five completed games from 2026-11-23 to 2026-12-02 ET, the most frequent starters by starts and minutes included Andrew Nembhard (5/5 starts, 32.8 minutes per team game); Pascal Siakam (5/5 starts, 31.2 minutes per team game); Ivica Zubac (5/5 starts, 26.6 minutes per team game). Obi Toppin came off the bench in 5 games and averaged 19.0 minutes per team game. A stable closing unit is unconfirmed.
 
 ## On-court tendencies
 
-2026–27 regular season through Dec. 1 ET (21 games): 111.5 points scored and 114.7 allowed per game. In the last five completed games (3 away), 2–3, 109.8 scored and 111.8 allowed per game, 36.1% of attempts from three, 49.9% effective field-goal percentage and 12.4 turnovers per game. Box-score possession estimates give 108.1 points scored and 110.1 allowed per 100 possessions in those five games. This sample is descriptive and sensitive to opponents and availability.
+Through 2026-12-02 ET, the 2026–27 regular season shows 112.2 points scored and 114.9 allowed per game (22 games). The last five went 3–2, with 114.0 scored and 113.0 allowed per game. In those five, 39.4% of shots were three-point attempts, effective field-goal percentage was 53.2%, and the team averaged 13.0 total turnovers. Estimated points per 100 possessions were 113.1 scored and 112.1 allowed, using the mean of both teams’ box-score possession estimates. The recent sample is sensitive to opponents, venue and personnel.
 
 ## Competitive posture
 
-7–14 through Dec. 1 ET. The preseason outlook describes a rebound toward playoff contention around Tyrese Haliburton and an upgraded frontcourt. Current game-specific incentives and rotation priorities are unknown.
+The team entered Dec. 7 ET 8–14, in conference position 11, with a -60 point differential. Current game-specific incentives beyond standings position are unconfirmed.
 
 ## Sources
 
-- [Coach directory](https://hoopsnightly.com/coaches)
-- [ESPN 2026–27 schedule and results](https://www.espn.com/nba/team/schedule/_/name/ind/season/2027)
-- [NBA season preview](https://www.nba.com/news/2026-27-season-preview-ind)
-- [2026-11-22 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910034) · [2026-11-23 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910038) · [2026-11-27 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909328) · [2026-11-28 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910048) · [2026-12-01 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910068)
+- [Coach directory](https://hoopsnightly.com/coaches) · [2026–27 standings](https://site.api.espn.com/apis/v2/sports/basketball/nba/standings?season=2027) · [Team schedule](https://www.espn.com/nba/team/schedule/_/name/ind/season/2027)
+- Recent box scores: [2026-11-23 OKC @ IND](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910038) · [2026-11-27 PHI @ IND](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909328) · [2026-11-28 IND @ CHI](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910048) · [2026-12-01 IND @ CLE](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910068) · [2026-12-02 IND @ ATL](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910085).
