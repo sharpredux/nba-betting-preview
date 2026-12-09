@@ -1,25 +1,25 @@
 ---
 team: SAS
 season: 2026-27
-last_refreshed_at: 2026-12-03T02:17:56Z
+last_refreshed_at: 2026-12-09T02:38:41Z
 ---
 # San Antonio Spurs
 
 ## Coaching and rotations
 
-The coach directory lists Mitch Johnson. From 2026-11-23 through 2026-11-30 ET, the most frequent starters by games started and minutes included Stephon Castle (5/5 starts, 34.8 minutes/game), Devin Vassell (5/5 starts, 33.2 minutes/game), Julian Champagnie (5/5 starts, 32.6 minutes/game). Keldon Johnson came off the bench 5 times and averaged 24.0 minutes per team game. Close-game substitutions appeared in 2/5 games. Examples include the following substitutions. On 2026-11-25 with 5:44 left and a -3 margin, Victor Wembanyama enters the game for Luke Kornet. On 2026-11-27 with 5:48 left and a +3 margin, Devin Vassell enters the game for Dylan Harper. These are individual substitutions and provide limited evidence of a stable closing unit.
+Mitch Johnson is head coach. In the five completed games from Nov. 27 to Dec. 4 ET, Devin Vassell and De’Aaron Fox started all five and averaged 31.6 and 31.4 minutes, respectively. Victor Wembanyama started each of his four appearances and averaged 34.2 minutes. He and Fox checked in together with 5:48 left against the Lakers (up three) and 5:37 left at Dallas (up one). Those two close games offer limited evidence about the full closing unit. Dylan Harper started the final two games of the sample.
 
 ## On-court tendencies
 
-2026–27 regular season through Dec. 1 ET (22 games): 117.2 points scored and 106.7 allowed per game. In the last five completed games (3 away), 3–2, 116.8 scored and 111.2 allowed per game, 46.1% of attempts from three, 54.4% effective field-goal percentage and 13.0 turnovers per game. Box-score possession estimates give 115.9 points scored and 110.4 allowed per 100 possessions in those five games. This sample is descriptive and sensitive to opponents and availability.
+Through Dec. 4 ET, 24 regular-season games including NBA Cup games counted in the standings: 117.8 points scored and 107.4 allowed per game. Hoops Nightly lists 118.7 offensive rating, 108.1 defensive rating, 98.9 pace and a 12.9% turnover rate. The last five games were 4–1 with 119.8 points scored and 112.8 allowed per game, including three games against Boston, Milwaukee and Dallas in which the Spurs topped 124 points. Wembanyama scored 34.8 per appearance in that span.
 
 ## Competitive posture
 
-17–5 through Dec. 1 ET. The NBA preseason preview frames a return to the Finals as the objective around Wembanyama. Current game-specific incentives and rotation priorities are unknown.
+The Spurs were 19–5 and first in the West entering the Cup semifinal. The preseason outlook puts a return to the Finals at the center of the season. A Cup semifinal is single elimination.
 
 ## Sources
 
-- [Coach directory](https://hoopsnightly.com/coaches)
-- [ESPN 2026–27 schedule and results](https://www.espn.com/nba/team/schedule/_/name/sa/season/2027)
-- [NBA season preview](https://www.nba.com/news/2026-27-season-preview-sas)
-- [2026-11-23 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910045) · [2026-11-25 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909325) · [2026-11-27 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909333) · [2026-11-29 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910052) · [2026-11-30 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910066)
+- [Spurs coach biography](https://www.nba.com/spurs/mitch-johnson)
+- [2026–27 team statistics](https://hoopsnightly.com/stats) · [Scoring and recent games](https://thehoopledger.com/games/0022601230/)
+- [Nov. 27 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909333) · [Nov. 29](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910052) · [Nov. 30](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910066) · [Dec. 2](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910088) · [Dec. 4](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451)
+- [NBA standings](https://www.nba.com/standings) · [NBA season preview](https://www.nba.com/news/2026-27-season-preview-sas) · [Cup semifinal](https://www.nba.com/game/sas-vs-mem-0022601230)

@@ -1,25 +1,25 @@
 ---
 team: MEM
 season: 2026-27
-last_refreshed_at: 2026-12-03T02:17:56Z
+last_refreshed_at: 2026-12-09T02:38:41Z
 ---
 # Memphis Grizzlies
 
 ## Coaching and rotations
 
-The coach directory lists Tuomas Iisalo. From 2026-11-23 through 2026-12-01 ET, the most frequent starters by games started and minutes included Kris Murray (5/5 starts, 31.2 minutes/game), Cedric Coward (5/5 starts, 28.8 minutes/game), Ty Jerome (5/5 starts, 27.0 minutes/game). Cam Spencer came off the bench 5 times and averaged 25.2 minutes per team game. Close-game substitutions appeared in 2/5 games. Examples include the following substitutions. On 2026-11-29 with 4:04 left and a -1 margin, Ty Jerome enters the game for Jahmai Mashack. On 2026-12-01 with 5:20 left and a +0 margin, Isaiah Stewart enters the game for Lawson Lovering. These are individual substitutions and provide limited evidence of a stable closing unit.
+Tuomas Iisalo is head coach and won Western Conference Coach of the Month for October and November. From Nov. 27 to Dec. 5 ET, Kris Murray, Cedric Coward, Ty Jerome and Jaylen Wells started all five games, with Murray and Coward averaging 29.8 and 29.6 minutes. Cam Spencer averaged 28.2 minutes, 15.4 points and 5.8 assists off the bench across the five. Iisalo discussed Spencer’s move to point guard after the Portland game. Jerome and Murray checked in together at 4:04 against the Lakers (down one) and 3:44 at Philadelphia (tied). The closing sample covers two comparable games.
 
 ## On-court tendencies
 
-2026–27 regular season through Dec. 1 ET (22 games): 117.6 points scored and 109.9 allowed per game. In the last five completed games (3 away), 3–2, 107.6 scored and 104.6 allowed per game, 45.0% of attempts from three, 52.3% effective field-goal percentage and 13.6 turnovers per game. Box-score possession estimates give 111.3 points scored and 108.2 allowed per 100 possessions in those five games. This sample is descriptive and sensitive to opponents and availability.
+Through Dec. 5 ET, 24 regular-season games including NBA Cup games counted in the standings: 115.8 points scored and 108.5 allowed per game. Hoops Nightly lists 117.0 offensive rating, 109.7 defensive rating, 98.5 pace and a 16.0% turnover rate. The last five games were 2–3 with 99.4 points scored and 100.0 allowed per game, with four games away and three games below 100 points. In the Portland win, Memphis committed nine turnovers and Spencer had 24 points and seven assists.
 
 ## Competitive posture
 
-15–7 through Dec. 1 ET. The preseason outlook describes a youth transition after major trades, with Cameron Boozer, Cedric Coward and Zach Edey as development priorities. Current game-specific incentives and rotation priorities are unknown.
+Memphis was 16–8 and fifth in the West entering the single-elimination Cup semifinal. The preseason outlook highlighted development around Boozer, Coward and Edey after major roster changes. Iisalo’s team earned the home semifinal by winning its Cup group and then beating Portland on the road.
 
 ## Sources
 
-- [Coach directory](https://hoopsnightly.com/coaches)
-- [ESPN 2026–27 schedule and results](https://www.espn.com/nba/team/schedule/_/name/mem/season/2027)
-- [NBA season preview](https://www.nba.com/news/2026-27-season-preview-mem)
-- [2026-11-23 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910036) · [2026-11-25 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909321) · [2026-11-27 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909331) · [2026-11-29 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910051) · [2026-12-01 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910069)
+- [Grizzlies coaching announcement](https://www.nba.com/grizzlies/news/tuomas-iisalo-named-nba-western-conference-coach-of-the-month) · [Iisalo’s Portland postgame conference](https://www.youtube.com/watch?v=n0ayeAn_dmU)
+- [2026–27 team statistics](https://hoopsnightly.com/stats) · [Scoring and recent games](https://thehoopledger.com/games/0022601230/)
+- [Nov. 27 box score and play-by-play](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909331) · [Nov. 29](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910051) · [Dec. 1](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910069) · [Dec. 2](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910076) · [Dec. 5](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909453)
+- [NBA standings](https://www.nba.com/standings) · [NBA season preview](https://www.nba.com/news/2026-27-season-preview-mem) · [Cup semifinal](https://www.nba.com/game/sas-vs-mem-0022601230)
